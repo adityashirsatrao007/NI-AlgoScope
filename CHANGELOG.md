@@ -5,6 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.15.0](https://github.com/algoscope-hq/AlgoScope/compare/v1.14.0...v1.15.0) (2026-07-26)
+
+
+### Features
+
+* add Hash Table (HashMap) visualizer to Abstract Data Types ([dc33962](https://github.com/algoscope-hq/AlgoScope/commit/dc339623831ab4834bfa3ecd4fcb7270d5671e3e))
+
+
+### Bug Fixes
+
+* list & format ([a0d1591](https://github.com/algoscope-hq/AlgoScope/commit/a0d1591b461ee02a5d6d56be12208db2f511f16f))
+
 ## [1.14.0] - 2026-07-26
 
 ### Added
@@ -1336,4 +1348,3 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - ➕ vite.config.js
 - ➕ yarn.lock
 ```
-
